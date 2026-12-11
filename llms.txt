@@ -1,0 +1,19 @@
+# ecommerce-faq-suggestion-python
+
+> A Python service that suggests related ecommerce FAQ answers as users type.
+
+## What this repository proves
+
+User outcome: A focused retrieval and reranking workflow for order-support questions.
+Use case: typed FAQ suggestions
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url=BASE_URL`
+
+Infrai capabilities used: embeddings, vector.query, vector.collection.create, vector.upsert, ai.rerank
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_faq_suggestion_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
